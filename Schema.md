@@ -13,7 +13,7 @@
 | ------------- |:-------------:| -----:|
 | `id`      | integer | not null, primary key |
 | `name`      | string      | not null, indexed |
-| `about` | text      | not null |
+| `about` | text      | optional |
 | `picture_url`     | string      | not null |
 | `nickname`      | string      | optional, indexed |
 
