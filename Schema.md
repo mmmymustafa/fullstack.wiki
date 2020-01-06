@@ -1,51 +1,59 @@
 
-# Users
+# `Users`
 | Column Name        | Data Type           | Details  |
 | ------------- |:-------------:| -----:|
-| id      | integer | not null, primary key |
-| username      | string      |   not null, unique, indexed |
-| password_digest | string      |    not null |
-| session_token     | string      |   not null, unique, indexed |
+| `id`      | integer | not null, primary key |
+| `username`      | string      |   not null, unique, indexed |
+| `password_digest` | string      |    not null |
+| `session_token`     | string      |   not null, unique, indexed |
 
 
-# Artists
+# `Artists`
 | Column Name        | Data Type           | Details  |
 | ------------- |:-------------:| -----:|
-| id      | integer | not null, primary key |
-| name      | string      | not null, indexed |
-| about | text      | not null |
-| picture_url     | string      | not null |
-| nickname      | string      | optional, indexed |
+| `id`      | integer | not null, primary key |
+| `name`      | string      | not null, indexed |
+| `about` | text      | not null |
+| `picture_url`     | string      | not null |
+| `nickname`      | string      | optional, indexed |
 
-# Albums
+# `Albums`
 | Column Name        | Data Type           | Details  |
 | ------------- |:-------------:| -----:|
-| id      | integer | not null, primary key |
-| title      | string      | not null, indexed |
-| artist_id      | integer      | not null, indexed |
-| about | text      | not null |
-| cover_img_url     | string    | not null |
+| `id`      | integer | not null, primary key |
+| `title`      | string      | not null, indexed |
+| `artist_id`      | integer      | not null, indexed |
+| `about` | text      | not null |
+| `cover_img_url`     | string    | not null |
 
-# Songs
+# `Songs`
 | Column Name        | Data Type           | Details  |
 | ------------- |:-------------:| -----:|
-| id      | integer | not null, primary key |
-| title      | string      | not null, indexed |
-| artist_id      | integer      | not null, indexed |
-| album_id      | integer      | not null, indexed |
-| about | text      | not null |
-| lyrics | text      | not null |
-| info_id     | integer   | not null, indexed |
-| music_video_url     | string    | optional |
-| audio_sample_url     | string    | optional |
+| `id`      | integer | not null, primary key |
+| `title`      | string      | not null, indexed |
+| `artist_id`      | integer      | not null, indexed |
+| `album_id`      | integer      | not null, indexed |
+| `about` | text      | not null |
+| `lyrics` | text      | not null |
+| `info_id`     | integer   | not null, indexed |
+| `music_video_url`     | string    | optional |
+| `audio_sample_url`     | string    | optional |
 
-# Comments
+# `Comments`
 | Column Name        | Data Type           | Details  |
 | ------------- |:-------------:| -----:|
-| id      | integer | not null, primary key |
-| user_id      | string      | not null, indexed |
-| song_id      | integer      | not null, indexed |
-| album_id      | integer      | not null, indexed |
-| body | text   | not null |
+| `id`      | integer | not null, primary key |
+| `user_id`      | integer      | not null, indexed |
+| `song_id`      | integer      | not null, indexed |
+| `album_id`      | integer      | not null, indexed |
+| `body` | text   | not null |
+
+# `Annotations`
+| Column Name        | Data Type           | Details  |
+| ------------- |:-------------:| -----:|
+| `id`      | integer | not null, primary key |
+| `user_id`      | integer      | not null, indexed |
+| `song_id`      | integer      | not null, indexed |
+| `body` | text   | not null |
 
 --- More to be added to schema: info ---
