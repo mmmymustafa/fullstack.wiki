@@ -23,7 +23,7 @@
 | `id`      | integer | not null, primary key |
 | `title`      | string      | not null, indexed |
 | `artist_id`      | integer      | not null, indexed |
-| `about` | text      | not null |
+| `about` | text      | optional |
 | `cover_img_url`     | string    | not null |
 
 # `Songs`
