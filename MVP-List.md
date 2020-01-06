@@ -25,6 +25,6 @@ Disneyus is a clone of Genius lyrics website that will feature Disney movies lyr
 ## 6. Follow and followers
 * Users can follow other users and be followed by other users
 
-## production README> 
+## production README
 
 
