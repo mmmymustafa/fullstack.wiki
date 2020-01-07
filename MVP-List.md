@@ -8,23 +8,25 @@ Disneyus is a clone of Genius lyrics website that will feature Disney movies lyr
 * Users also have the option to demo login and try how a user can interact with UI
 * the main features such as comment and annotate can only be done while logged in
 
-## 3. Annotations
+## 3. Tracks
+* Users can view a song's page and annotate lyrics
+* Users can leave comments about the song being viewed
+* Users can edit the about section of a song
+
+## 4. Annotations
 * Users can highlight a sentence or a part of the lyrics of a song and annotate it
 * Annotations can be upvoted or downvoted by other users
 * Annotations can be edited by other users and have to get approval for change
 
-## 4. Comments
+## 5. Comments
 * Users can comment on a track's page
 * Users can upvote or downvote comments
 * Comments show the date it was posted
 
-## 5. Upvotes
+## 6. Upvotes
 * Users can upvote a comment or an annotation
 * Users can also do the opposite which is downvote a comment or an annotation
 
-## 6. Follow and followers
-* Users can follow other users and be followed by other users
-
-## production README
+## 7. production README
 
 
