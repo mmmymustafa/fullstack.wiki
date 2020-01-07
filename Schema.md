@@ -38,13 +38,20 @@
 | `music_video_url`     | string    | optional |
 | `audio_sample_url`     | string    | optional |
 
-# `Comments`
+# `Album_Comments`
+| Column Name        | Data Type           | Details  |
+| ------------- |:-------------:| -----:|
+| `id`      | integer | not null, primary key |
+| `user_id`      | integer      | not null, indexed |
+| `album_id`      | integer      | not null, indexed |
+| `body` | text   | not null |
+
+# `Song_Comments`
 | Column Name        | Data Type           | Details  |
 | ------------- |:-------------:| -----:|
 | `id`      | integer | not null, primary key |
 | `user_id`      | integer      | not null, indexed |
 | `song_id`      | integer      | not null, indexed |
-| `album_id`      | integer      | not null, indexed |
 | `body` | text   | not null |
 
 # `Annotations`
