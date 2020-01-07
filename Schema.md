@@ -33,9 +33,8 @@
 | `title`      | string      | not null, indexed |
 | `artist_id`      | integer      | not null, indexed |
 | `album_id`      | integer      | not null, indexed |
-| `about` | text      | not null |
+| `about` | text      | optional |
 | `lyrics` | text      | not null |
-| `info_id`     | integer   | not null, indexed |
 | `music_video_url`     | string    | optional |
 | `audio_sample_url`     | string    | optional |
 
