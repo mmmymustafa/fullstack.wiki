@@ -58,11 +58,26 @@
 | `track_id`      | integer      | not null, indexed |
 | `body` | text   | not null |
 
-# `Upvotes`
+# `Annotation_Upvotes`
 | Column Name        | Data Type           | Details  |
 | ------------- |:-------------:| -----:|
 | `id`      | integer | not null, primary key |
 | `user_id`      | integer      | not null, indexed |
-| `liker_id`      | integer      | not null, indexed |
+| `annotation_id`      | integer      | not null, indexed |
+
+# `Song_Comments_Upvotes`
+| Column Name        | Data Type           | Details  |
+| ------------- |:-------------:| -----:|
+| `id`      | integer | not null, primary key |
+| `user_id`      | integer      | not null, indexed |
+| `song_comment_id`      | integer      | not null, indexed |
+
+# `Album_Comments_Upvotes`
+| Column Name        | Data Type           | Details  |
+| ------------- |:-------------:| -----:|
+| `id`      | integer | not null, primary key |
+| `user_id`      | integer      | not null, indexed |
+| `album_comment_id`      | integer      | not null, indexed |
+
 
 --- More to be added to schema: info ---
