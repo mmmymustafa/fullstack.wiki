@@ -14,7 +14,6 @@
 | `id`      | integer | not null, primary key |
 | `name`      | string      | not null, indexed |
 | `about` | text      | optional |
-| `picture_url`     | string      | not null |
 | `nickname`      | string      | optional, indexed |
 
 # `Albums`
@@ -24,7 +23,6 @@
 | `title`      | string      | not null, indexed |
 | `artist_id`      | integer      | not null, indexed |
 | `about` | text      | optional |
-| `cover_img_url`     | string    | not null |
 
 # `Songs`
 | Column Name        | Data Type           | Details  |
@@ -35,8 +33,6 @@
 | `album_id`      | integer      | not null, indexed |
 | `about` | text      | optional |
 | `lyrics` | text      | not null |
-| `music_video_url`     | string    | optional |
-| `audio_sample_url`     | string    | optional |
 
 # `Album_Comments`
 | Column Name        | Data Type           | Details  |
@@ -61,5 +57,12 @@
 | `user_id`      | integer      | not null, indexed |
 | `song_id`      | integer      | not null, indexed |
 | `body` | text   | not null |
+
+# `Upvotes`
+| Column Name        | Data Type           | Details  |
+| ------------- |:-------------:| -----:|
+| `id`      | integer | not null, primary key |
+| `user_id`      | integer      | not null, indexed |
+| `liker_id`      | integer      | not null, indexed |
 
 --- More to be added to schema: info ---
