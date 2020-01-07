@@ -5,7 +5,7 @@
      1:{
        id: 1,
        username: "DisneyOwnsStarWarsLMAO",
-       annotationsAuthoredIds :[1, 2]
+       annotationsAuthoredIds :[3]
      }
    },
    artists: {
