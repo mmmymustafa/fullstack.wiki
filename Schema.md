@@ -24,7 +24,7 @@
 | `artist_id`      | integer      | not null, indexed |
 | `about` | text      | optional |
 
-# `Songs`
+# `Tracks`
 | Column Name        | Data Type           | Details  |
 | ------------- |:-------------:| -----:|
 | `id`      | integer | not null, primary key |
@@ -47,7 +47,7 @@
 | ------------- |:-------------:| -----:|
 | `id`      | integer | not null, primary key |
 | `user_id`      | integer      | not null, indexed |
-| `song_id`      | integer      | not null, indexed |
+| `track_id`      | integer      | not null, indexed |
 | `body` | text   | not null |
 
 # `Annotations`
@@ -55,7 +55,7 @@
 | ------------- |:-------------:| -----:|
 | `id`      | integer | not null, primary key |
 | `user_id`      | integer      | not null, indexed |
-| `song_id`      | integer      | not null, indexed |
+| `track_id`      | integer      | not null, indexed |
 | `body` | text   | not null |
 
 # `Upvotes`
