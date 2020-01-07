@@ -11,16 +11,14 @@
    artists: {
      7:{
        id: 7,
-       name: "Elsa",
-       picture_url: "www.pictures.com/elsa"
+       name: "Elsa"
      }
    },
    albums: {
      2:{
        id: 2,
        title: "Frozen Soundtrack",
-       artist_id: 7,
-       cover_img_url: "www.albumcovers.com/frozen"
+       artist_id: 7
      }
    },
    songs: {
