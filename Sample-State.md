@@ -65,6 +65,6 @@
     annotationForm: ["Annotation can't be blank"],
     commentForm: ["Comment can't be blank"]
   },
-  session: { currentUserId: 1 }
+ session: { currentUserId: 1 }
 }
 ```
